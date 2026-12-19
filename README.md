@@ -1,4 +1,4 @@
 # Anushri.demo
 This is my first Git Repository.
 <br>
-Author - Anushri Patil
+Author - Anushri Patil (Anu Patil)
